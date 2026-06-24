@@ -1,0 +1,28 @@
+# Corpus — copyrighted annual/quarterly filings, not redistributed (see DATA.md)
+datasets/
+*.pdf
+
+# Secrets & keys
+.env
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Build artifacts / embeddings
+*.index
+*.npy
+*.pkl
+chunks.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

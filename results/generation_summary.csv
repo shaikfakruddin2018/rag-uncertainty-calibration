@@ -1,0 +1,8 @@
+metric,value
+qa_pairs,100
+answer_accuracy,0.66
+correct_answers,66
+errors,34
+overall_ECE,0.1695
+overall_Brier,0.228
+judge_model,gpt-4o-mini
